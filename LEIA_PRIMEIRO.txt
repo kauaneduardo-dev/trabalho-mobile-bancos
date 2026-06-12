@@ -1,0 +1,30 @@
+USE ESTA PASTA:
+
+trabalho-mobile-bancos-sdk54
+
+Ela esta no Expo SDK 54, que e a versao que o seu Expo Go pediu.
+
+Para abrir:
+
+1. Dê dois cliques em start-expo-sdk54.bat
+2. Espere aparecer o QR Code
+3. Escaneie pelo Expo Go
+
+Nao use as outras pastas:
+
+- trabalho-mobile-bancos
+- trabalho-mobile-bancos-sdk53
+- trabalho-mobile-base
+
+Essas ficaram so por causa dos testes de versao do Expo.
+
+Teste no app:
+
+1. Digite 1 e toque em Buscar.
+2. Deve aparecer Banco do Brasil.
+3. Digite um codigo errado, tipo 999999.
+4. Deve aparecer uma mensagem vermelha de erro.
+
+O Repository ja esta separado neste arquivo:
+
+src/repositories/BankRepository.js

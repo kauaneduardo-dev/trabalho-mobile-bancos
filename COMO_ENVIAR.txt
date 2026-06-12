@@ -1,0 +1,17 @@
+Para entregar o trabalho:
+
+1. Suba esta pasta no GitHub:
+
+trabalho-mobile-bancos-sdk54
+
+2. O repositorio precisa estar PUBLICO.
+
+3. Envie somente o link do repositorio para:
+
+sergiogabriel@prof.educacao.sp.gov.br
+
+4. Assunto do e-mail:
+
+Trabalho React Native - [Seu Nome Completo] - [Sua Turma]
+
+5. Antes de enviar, abra o link em uma aba anonima para conferir se esta publico.
