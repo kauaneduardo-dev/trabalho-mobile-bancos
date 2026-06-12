@@ -1,0 +1,24 @@
+O projeto ja esta com Git iniciado e commit feito.
+
+Falta criar o repositorio no GitHub:
+
+1. Entre em https://github.com/new
+2. Repository name:
+
+trabalho-mobile-bancos
+
+3. Marque Public.
+4. Nao marque README, .gitignore ou license.
+5. Clique em Create repository.
+6. Copie a URL HTTPS do repositorio.
+
+Depois me mande a URL, parecida com:
+
+https://github.com/seu-usuario/trabalho-mobile-bancos.git
+
+Com essa URL eu faco o push daqui.
+
+Comandos que serao usados:
+
+git remote add origin URL_DO_REPOSITORIO
+git push -u origin main
